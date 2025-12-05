@@ -1,0 +1,6 @@
+# Taskfile checksums
+.task/
+
+# Python
+__pycache__/
+.venv/

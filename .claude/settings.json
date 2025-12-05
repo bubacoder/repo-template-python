@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__ide",
+      "mcp__context7",
+      "WebSearch",
+      "WebFetch",
+      "Bash(pre-commit run:*)",
+      "Bash(task:*)"
+    ]
+  },
+  "env": {
+    "BASH_DEFAULT_TIMEOUT_MS": "600000",
+    "BASH_MAX_TIMEOUT_MS": "1800000"
+  }
+}

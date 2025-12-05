@@ -1,0 +1,11 @@
+{
+  "recommendations": [
+    "editorconfig.editorconfig",
+    "yzhang.markdown-all-in-one",
+    "ms-azuretools.vscode-containers",
+    "redhat.vscode-yaml",
+    "mhutchie.git-graph",
+    "charliermarsh.ruff",
+    "ban.spellright"
+  ]
+}
