@@ -1,7 +1,7 @@
 # https://docs.astral.sh/ruff/settings/
 
 target-version = "py313"
-line-length = 120
+line-length = 150
 
 [lint]
 select = [
@@ -31,6 +31,11 @@ ignore = [
 exclude = [
 ]
 
+[lint.extend-per-file-ignores]
+"tests/*" = [
+  "S101",    # Use of `assert` detected
+]
+
 [lint.isort]
 known-first-party = [
   "src",
@@ -42,4 +47,3 @@ known-first-party = [
 quote-style = "double"
 indent-style = "space"
 docstring-code-format = true
-skip-magic-trailing-comma = true
