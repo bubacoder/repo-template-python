@@ -1,0 +1,31 @@
+# https://taskfile.dev/ - Task is a task runner / build tool that aims to be simpler and easier to use than, for example, GNU Make.
+
+version: '3'
+
+tasks:
+  default:
+    desc: List all tasks
+    cmds:
+      - task --list-all
+
+  # See https://pre-commit.com for more information
+  lint:
+    desc: Run linting tools on all files (via pre-commit)
+    cmds:
+      - pre-commit run --all-files
+
+  test:
+    desc: Run all tests
+    cmds:
+      - uv run pytest
+
+  build:
+    desc: Run all linting and build tasks
+    cmds:
+      - task: lint
+      - task: test
+
+  pre-commit-update:
+    desc: Update pre-commit repositories
+    cmds:
+      - pre-commit autoupdate
