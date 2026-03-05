@@ -25,7 +25,7 @@ tasks:
       - task: lint
       - task: test
 
-  pre-commit-update:
+  update-pre-commit:
     desc: Update pre-commit repositories
     cmds:
       - pre-commit autoupdate
